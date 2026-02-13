@@ -1,0 +1,307 @@
+/***************Reset*********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  
+}
+/***************font******************/
+
+@font-face {
+  font-family: "im_fell_englishregular";
+  src:
+    url("fonts/imfellenglish-regular-webfont.woff2") format("woff2"),
+    url("fonts/imfellenglish-regular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.trykker-regular {
+  font-family: "Trykker", serif;
+  font-weight: 400;
+  font-style: normal;
+
+   font-family: "Trykker", serif;
+  font-weight:lighter;
+  font-style: normal;
+}
+
+/***************color******************/
+.color1 {
+  color: #ff6f91;
+}
+.color2 {
+  color: #ff9671;
+}
+.color3 {
+  color: #ffc75f;
+}
+.color4 {
+  color: #f9f871;
+}
+
+
+h1 {
+  font-family: "im_fell_englishregular";
+  margin-block: 2rem 1rem;
+  font-size: 2.5rem;
+  padding-left: 20px;
+  color: #B069DB;
+  
+}
+
+h2{
+  font-family: "Trykker, serif";
+  font-weight: bold;
+  font-style: normal;
+  padding-left: 20px;
+  margin-block: 1rem 0.5rem;
+  color:#8E4585 ;
+
+
+}
+h3{
+  font-family: "Trykker, serif";
+  font-weight: bold;
+  font-style: normal;
+   padding-left: 20px;
+  margin-block: 1rem 0.5rem;
+  color:#518071;
+  
+
+}
+p{
+   font-family: "Trykker, serif";
+   font-weight: lighter;
+  font-style: normal;
+  font-size: 18px;
+   padding-left: 20px;
+   padding-bottom: 1rem;
+   max-width: 65ch;
+   color:#bf2c82;
+  
+   
+  
+}
+
+.dl_list{
+  font-family: "Trykker, serif";
+  font-weight: lighter;
+  font-style: normal;
+   padding-left: 20px;
+   margin: 1rem ;
+   color: #0087d3;
+  
+   
+}
+
+footer{
+  font-family: "Trykker, serif";
+  font-weight: lighter;
+  font-style: normal;
+  padding-top: 2rem;
+}
+
+.new_computer{
+  border: 3px solid #dda0dd;
+  margin: 20px;
+  
+  
+}
+
+.old_computer{
+  
+  border: 3px solid #dda0dd;
+  margin: 20px;
+  
+}
+
+.Forside{
+  background-color:#eee6da ;
+  
+}
+
+
+
+.dummy-image{
+  border: 3px solid #dda0dd;
+  margin: 20px;
+  
+}
+.min_computer{
+ background-color:#eee6da ;
+}
+
+.specifikationer{
+  margin: 10px;
+  padding: 20px;
+}
+
+.img_mincomputer{
+   margin: 10px;
+  padding: 20px;
+}
+.min_computer{
+   margin: 10px;
+  padding: 20px;
+}
+
+.mincomputerliste{
+
+    font-family: "Trykker, serif";
+  font-weight: lighter;
+  font-style: normal;
+   padding-left: 20px;
+   margin: 1rem ;
+   color: #0087d3;
+  
+}
+
+
+
+.min_computer_link{
+  margin-top: 20px;
+   display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 11rem;
+    padding: 0.8rem;
+    border: 1px solid;
+    text-align: center;
+    color: blueviolet;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.4rem;
+    text-decoration: none;
+    
+}
+
+
+
+
+.operativsystem{
+   background-color:#eee6da ;
+}
+.mac_pic{
+   border: 3px solid #dda0dd;
+  margin: 20px;
+}
+.windows_pic{
+   border: 3px solid #dda0dd;
+  margin: 20px;
+}
+.tablet_pic{
+    border: 3px solid #dda0dd;
+  margin: 20px;
+}
+
+
+
+
+.grafikkort{
+   border: 3px solid #dda0dd;
+  margin: 20px;
+  
+}
+
+.luft{
+   border: 3px solid #dda0dd;
+  margin: 20px;
+
+}
+
+.motherboard1{
+   border: 3px solid #dda0dd;
+  margin: 20px;
+
+}
+.src{
+    border: 3px solid #dda0dd;
+  margin: 20px;
+
+}.vand{
+ 
+}
+
+.komponenter{
+background-color:#eee6da ;
+}
+
+
+
+
+
+.galleri{
+  background-color:#eee6da ;
+}
+
+
+
+.galleri{
+  background-color:#eee6da ;
+}
+
+
+
+
+
+/***************menu******************/
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color:#dfa810;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #B069DB;
+}
+
+@media (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+}
+
+
+
+
